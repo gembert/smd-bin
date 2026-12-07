@@ -1,0 +1,17 @@
+chage
+chfn
+chsh
+expiry
+gpasswd
+inetutils-ping
+inetutils-ping6
+inetutils-traceroute
+mount
+mount.cifs
+newgidmap
+newuidmap
+passwd
+ssh-keysign
+su
+sudo
+umount
