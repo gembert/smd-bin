@@ -6,6 +6,11 @@ architectures using tonistiigi/binfmt (QEMU). Built on x86-64. Folders named
 based on the debian variant name. Most output aside from the binaries is put in
 a root squashfs. Downloads at https://smd-bin.net.
 
+Example use:
+wget https://smd-bin.net/$(uname -m)/bash
+chmod u+x ./bash
+./bash --version
+
 General changes:
 - edited build to target static output
 - try to skip documentation and testing
